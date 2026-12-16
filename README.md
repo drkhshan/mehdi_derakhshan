@@ -222,3 +222,98 @@ The following websites represent projects I have worked on across different indu
 > **如需完整项目列表及我在各项目中的具体职责，请联系我。**
 
 </details>
+<details>
+<summary>English more avout me</summary>
+
+  # From Web Development to Software Development: A Little About Me
+
+Hello, DEV Community! 👋
+
+I’m **Mehdi Derakhshan**, a web developer with a background in Computer Science and Information Technology. My experience centres on PHP, WordPress, website development and technical SEO. I’m now building on that foundation as I explore Python, automation and AI.
+
+![Mehdi Derakhshan](https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/0z2qtkmqdulj11bgpf07.jpg)
+
+I’ve spent more than five years working across web development and digital projects. Over time, my work has grown beyond building pages to include custom functionality, troubleshooting, performance improvements and managing websites throughout their lifecycle.
+
+This is my introduction to the DEV Community: a little about my background, the technologies I work with and where I’d like to take my development journey next.
+
+## Building Beyond the Interface
+
+I enjoy the problem-solving side of development: understanding a requirement, working out how the pieces fit together and building a practical solution.
+
+My experience includes:
+
+- Planning and developing websites from the ground up
+- Customising and extending PHP-based websites
+- Developing WordPress themes and plugins
+- Building business and e-commerce websites
+- Troubleshooting and improving existing systems
+- Working on technical SEO and website performance
+- Managing websites from launch through ongoing improvements
+
+Working across development and SEO has shaped how I approach web projects. Code, performance, accessibility, content structure and user needs are connected—and decisions in one area can affect the others.
+
+## PHP and WordPress
+
+PHP has been central to much of my practical web development work. I’m particularly interested in using it to extend WordPress beyond its standard features.
+
+My work in this area includes:
+
+- Customising WordPress functionality with PHP
+- Developing and extending plugins
+- Modifying themes and templates
+- Implementing features for specific business requirements
+- Integrating website components
+- Diagnosing technical issues
+- Improving website functionality and performance
+
+I enjoy looking beyond the visible interface to understand how a system works and how it can be made more useful and maintainable.
+
+## Exploring Python, Automation and AI
+
+I’m expanding my focus towards Python, automation and AI. I’m interested in how these technologies can help developers solve practical problems and improve everyday workflows.
+
+Areas I’m exploring include:
+
+- Python scripting and automation
+- API integrations
+- Data processing and analysis
+- AI-powered features for web applications
+- Automating repetitive development and content workflows
+
+I’m continuing to develop my experience in these areas and look forward to sharing what I learn as I build and experiment.
+
+## Where I’m Headed
+
+My goal is to continue growing from web development into broader software development, strengthening my skills in application development, PHP, Python and AI-enabled solutions.
+
+I’m also preparing for a future career move to Australia, with **Developer Programmer (ANZSCO 261312)** as my intended professional direction. I see this as an opportunity to build on my experience, deepen my technical skills and contribute to software development projects in an international environment.
+
+## What I’ll Share on DEV
+
+I plan to use DEV to share practical lessons, experiments and ideas from my work and learning. Topics I’m interested in writing about include:
+
+- PHP and practical web development
+- WordPress plugin development
+- Python scripting and automation
+- AI in web applications
+- Website performance and architecture
+- Technical SEO from a developer’s perspective
+- Challenges and lessons from real-world projects
+
+Rather than simply listing technologies, I’d like to share what I’ve tried, what I’ve learned and what I might do differently next time.
+
+## Let’s Connect
+
+If you’d like to see my résumé or portfolio, please visit [iranseo.top](https://iranseo.top) or message me on Telegram: [@mm3_mm3](https://t.me/mm3_mm3).
+
+- **Website:** [iranseo.top](https://iranseo.top)
+- **LinkedIn:** [Mehdi Derakhshan](https://www.linkedin.com/in/mehdi-derakhshan-ab2160202/)
+- **GitHub:** [github.com/drkhshan/mehdi_derakhshan](https://github.com/drkhshan/mehdi_derakhshan)
+- **Telegram:** [@mm3_mm3](https://t.me/mm3_mm3)
+
+Thanks for reading. I’m looking forward to learning from the DEV community and sharing more along the way.
+
+**Mehdi Derakhshan**  
+*Web Developer | PHP & WordPress | Exploring Python, Automation and AI*
+</details>
