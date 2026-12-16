@@ -1,319 +1,142 @@
 # Mehdi Derakhshan
 
-**Web Designer & Developer · Technical SEO Specialist · AI-Powered Digital Solutions**
+**Web Developer & Designer · Technical SEO Specialist · PHP & WordPress**
 
-I work across web design, website development, technical SEO, and AI-assisted digital workflows. My projects span industrial machinery, packaging, automotive services, digital content, e-commerce, and online platforms.
+I build and improve websites, from developing custom WordPress features to diagnosing performance issues and improving site structure for users and search engines. I have a background in computer science and information technology and more than five years of experience across web development and digital projects.
 
-- 🌐 **Portfolio & website:** [iranseo.top](https://iranseo.top)
-- 📍 **Location:** Iran
-- 🤝 **Open to:** International collaboration and relevant opportunities
-- ✉️ **Email:** [mehdidrakhshan32@gmail.com](mailto:mehdidrakhshan32@gmail.com)
-- 🔗 **LinkedIn:** [linkedin.com/in/mehdi-derakhshan-ab2160202](https://ir.linkedin.com/in/mehdi-derakhshan-ab2160202)
-- 📝 **DEV Community:** [dev.to/canseo](https://dev.to/canseo)
-- 💬 **Telegram:** [@mm3_mm3](https://t.me/mm3_mm3)
+Based in Iran · Open to international collaboration and development opportunities
+
+[Personal website](https://iranseo.top) · [LinkedIn](https://www.linkedin.com/in/mehdi-derakhshan-ab2160202/) · [DEV Community](https://dev.to/canseo) · [Telegram](https://t.me/mm3_mm3)  
+Email: `mehdidrakhshan32@gmail.com`
 
 ## What I do
 
-- Website design and development
-- WordPress, Elementor, PHP, HTML, CSS, and JavaScript
-- Technical and on-page SEO
-- Website structure, internal linking, and structured data
-- SEO audits, keyword research, and content strategy
-- AI-assisted research, content, and web workflows
+- **Web development:** Build business and e-commerce websites with WordPress, Elementor, PHP, HTML, CSS, and JavaScript.
+- **WordPress customization:** Develop and extend themes and plugins, integrate features, and troubleshoot existing websites.
+- **Technical and on-page SEO:** Audit websites and improve site architecture, internal linking, structured data, and performance.
+- **Research and content:** Conduct keyword research, plan content, and use AI tools to support research and routine web workflows.
 
-## Selected projects
+## Selected projects by brand
 
-The following websites represent projects I have worked on across different industries. My role and scope of work may vary from project to project.
+- **Industrial machinery & manufacturing:** ZMMCO, Arian Zagros Machinery, Packation Machinery, Dryer Machinery
+- **Automotive services:** ZoodKomak
+- **Content, commerce & digital platforms:** Chimohtava, Afrooz Color, Hardware Center, Lynna, Jamehno
 
-### Industrial machinery & manufacturing
+My role and scope of work varied by project. **For my résumé and full project portfolio, including details about my role in each project, message me on [Telegram](https://t.me/mm3_mm3) or [LinkedIn](https://www.linkedin.com/in/mehdi-derakhshan-ab2160202/).**
 
-- **[ZMMCO](https://zmmco.com/)** — Website project for an industrial machinery business, focused on presenting equipment and manufacturing solutions to business customers.
-- **[Arian Zagros Machinery](https://arianzagrosmachinery.com/)** — Digital presence for a machinery and industrial equipment company, helping visitors explore its business and product offering.
-- **[Packation Machinery](https://packationmachinery.com/)** — Website project in the packaging machinery sector, presenting packaging equipment and related solutions.
-- **[Dryer Machinery](https://dryer-machinery.com/)** — Website project focused on industrial drying machinery and equipment-related information.
+## What I’m learning next
 
-### Automotive & customer services
+I’m building on my PHP and WordPress experience to move into broader software development. I’m currently exploring Python scripting, API integrations, data processing, and ways to automate repetitive work or add useful AI-assisted features to web applications.
 
-- **[ZoodKomak](https://zoodkomak.com/)** — Website project for an automotive assistance service, providing an online presence for drivers seeking support and service information.
+<details>
+<summary>More about my background and goals</summary>
 
-### Content, commerce & digital platforms
+### From web development to software development
 
-- **[Chimohtava](https://chimohtava.ir/)** — Digital content project focused on presenting information and services through a dedicated website.
-- **[Afrooz Color](https://afroozcolor.com/)** — Website project for a color-related business, presenting its brand, products, or services online.
-- **[Hardware Center](https://hardwarecenter.ir/)** — Website project in the hardware and technology sector, supporting the presentation of products and business information.
-- **[Lynna](https://lynna.app/)** — Digital product project for an app-based platform, with a web presence supporting its product and brand.
-- **[Jamehno](https://jamehno.com/)** — Website project for a digital platform, presenting its services and information to online visitors.
+I enjoy taking a business requirement and turning it into a feature that’s useful and maintainable. My work has grown from designing and building websites to extending them with custom functionality, fixing issues after launch, and improving how they perform over time. Working across development and SEO has taught me to consider code, accessibility, performance, content structure, and user needs together.
 
-> This is a selection of projects, not a complete client or project list.  
-> **For a full project list and details about my role in each project, please contact me.**
+I’m preparing for a future career move to Australia, with Developer Programmer (ANZSCO 261312) as my intended professional direction. On [DEV Community](https://dev.to/canseo), I plan to share practical lessons from PHP and WordPress development, experiments with Python and automation, and what I’ve learned about website performance and technical SEO.
+![Mehdi Derakhshan](https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/0z2qtkmqdulj11bgpf07.jpg)
 
-## Technologies & areas of work
-
-`WordPress` · `Elementor` · `PHP` · `HTML` · `CSS` · `JavaScript`  
-`Technical SEO` · `On-page SEO` · `Structured Data` · `SEO Audits`  
-`Keyword Research` · `Content Strategy` · `AI-assisted Workflows`
-
----
+</details>
 
 <details>
 <summary>فارسی</summary>
 
-# مهدی درخشان
+## مهدی درخشان
 
-**طراح و توسعه‌دهنده وب · متخصص سئوی فنی · راهکارهای دیجیتال مبتنی بر هوش مصنوعی**
+**طراح و توسعه‌دهندهٔ وب · متخصص سئوی فنی · توسعه با PHP و وردپرس**
 
-در حوزهٔ طراحی و توسعهٔ وب‌سایت، سئوی فنی و استفادهٔ کاربردی از هوش مصنوعی فعالیت می‌کنم. تجربهٔ پروژه‌هایم صنایع مختلفی مانند ماشین‌آلات صنعتی، بسته‌بندی، خدمات خودرو، تولید محتوا، تجارت آنلاین و پلتفرم‌های دیجیتال را در بر می‌گیرد.
+در زمینهٔ طراحی، توسعه و بهبود وب‌سایت‌ها کار می‌کنم؛ از ساخت قابلیت‌های اختصاصی برای وردپرس تا رفع مشکلات فنی، بهبود عملکرد و اصلاح ساختار سایت برای کاربران و موتورهای جست‌وجو. پیش‌زمینه‌ام علوم کامپیوتر و فناوری اطلاعات است و بیش از پنج سال در توسعهٔ وب و پروژه‌های دیجیتال تجربه دارم.
 
-- 🌐 **وب‌سایت و نمونه‌کار:** [iranseo.top](https://iranseo.top)
-- 📍 **محل فعالیت:** ایران
-- 🤝 **آمادهٔ همکاری:** پروژه‌های بین‌المللی و همکاری‌های حرفه‌ای
-- ✉️ **ایمیل:** [mehdidrakhshan32@gmail.com](mailto:mehdidrakhshan32@gmail.com)
-- 🔗 **لینکدین:** [مشاهدهٔ پروفایل](https://ir.linkedin.com/in/mehdi-derakhshan-ab2160202)
-- 📝 **DEV Community:** [dev.to/canseo](https://dev.to/canseo)
-- 💬 **تلگرام:** [@mm3_mm3](https://t.me/mm3_mm3)
+ساکن ایران هستم و از همکاری‌های بین‌المللی و فرصت‌های توسعهٔ نرم‌افزار استقبال می‌کنم.
 
-## حوزه‌های کاری
+[وب‌سایت شخصی](https://iranseo.top) · [لینکدین](https://www.linkedin.com/in/mehdi-derakhshan-ab2160202/) · [DEV Community](https://dev.to/canseo) · [تلگرام](https://t.me/mm3_mm3)  
+ایمیل: `mehdidrakhshan32@gmail.com`
 
-- طراحی و توسعهٔ وب‌سایت
-- وردپرس، المنتور، PHP، HTML، CSS و JavaScript
-- سئوی فنی و سئوی داخلی
-- بهینه‌سازی ساختار سایت، لینک‌سازی داخلی و داده‌های ساختاریافته
-- بررسی فنی سایت، تحقیق کلمات کلیدی و استراتژی محتوا
-- استفاده از هوش مصنوعی در تحقیق، تولید محتوا و فرایندهای کاری وب
+### حوزه‌های کاری
 
-## پروژه‌های منتخب
+- **طراحی و توسعهٔ وب:** ساخت وب‌سایت‌های شرکتی و فروشگاهی با وردپرس، المنتور، PHP، HTML، CSS و JavaScript.
+- **توسعهٔ وردپرس:** ساخت و توسعهٔ قالب و افزونه، پیاده‌سازی قابلیت‌های اختصاصی و رفع مشکلات فنی سایت.
+- **سئوی فنی و داخلی:** بررسی فنی سایت، بهبود معماری صفحات، لینک‌سازی داخلی، داده‌های ساختاریافته و عملکرد سایت.
+- **تحقیق و محتوا:** تحقیق کلمات کلیدی، برنامه‌ریزی محتوا و استفاده از ابزارهای هوش مصنوعی برای تحقیق و کارهای روزمرهٔ وب.
 
-فهرست زیر نمونه‌ای از وب‌سایت‌هایی است که در پروژه‌های مرتبط با آن‌ها فعالیت داشته‌ام. نقش و محدودهٔ همکاری من در هر پروژه ممکن است متفاوت باشد.
+### برندهای منتخب
 
-### ماشین‌آلات صنعتی و تولیدی
+- **ماشین‌آلات صنعتی و تولید:** ZMMCO، آریان زاگرس ماشین، Packation Machinery، Dryer Machinery
+- **خدمات خودرو:** زودکمک
+- **محتوا، تجارت و پلتفرم‌های دیجیتال:** چی محتوا، افروز کالر، Hardware Center، Lynna، جامع نو
 
-- **[ZMMCO](https://zmmco.com/)** — پروژهٔ وب‌سایت در حوزهٔ ماشین‌آلات صنعتی، با تمرکز بر معرفی تجهیزات و راهکارهای تولیدی به مشتریان کسب‌وکار.
-- **[آریان زاگرس ماشین](https://arianzagrosmachinery.com/)** — حضور دیجیتال یک مجموعهٔ فعال در حوزهٔ ماشین‌آلات و تجهیزات صنعتی، برای معرفی فعالیت‌ها و محصولات به مخاطبان.
-- **[Packation Machinery](https://packationmachinery.com/)** — پروژهٔ وب‌سایت در حوزهٔ ماشین‌آلات بسته‌بندی، با هدف معرفی تجهیزات و راهکارهای مرتبط با بسته‌بندی.
-- **[Dryer Machinery](https://dryer-machinery.com/)** — پروژهٔ وب‌سایت متمرکز بر ماشین‌آلات خشک‌کن صنعتی و ارائهٔ اطلاعات مرتبط با تجهیزات.
+نقش و محدودهٔ همکاری‌ام در هر پروژه متفاوت بوده است. **برای دریافت رزومه، فهرست کامل پروژه‌ها و جزئیات نقش من در هرکدام، در [تلگرام](https://t.me/mm3_mm3) یا [لینکدین](https://www.linkedin.com/in/mehdi-derakhshan-ab2160202/) به من پیام بدهید.**
 
-### خدمات خودرو و مشتریان
+### مسیر یادگیری و توسعه
 
-- **[زودکمک](https://zoodkomak.com/)** — پروژهٔ وب‌سایت در حوزهٔ خدمات و امداد خودرو، برای معرفی خدمات و راهنمایی رانندگانی که به پشتیبانی نیاز دارند.
-
-### محتوا، تجارت و پلتفرم‌های دیجیتال
-
-- **[چی محتوا](https://chimohtava.ir/)** — پروژهٔ محتوایی و دیجیتال با تمرکز بر ارائهٔ اطلاعات یا خدمات از طریق وب‌سایت.
-- **[افروز کالر](https://afroozcolor.com/)** — پروژهٔ وب‌سایت برای کسب‌وکاری در حوزهٔ رنگ، با هدف معرفی برند، محصولات یا خدمات در فضای آنلاین.
-- **[Hardware Center](https://hardwarecenter.ir/)** — پروژهٔ وب‌سایت در حوزهٔ سخت‌افزار و فناوری، برای معرفی محصولات و اطلاعات کسب‌وکار.
-- **[Lynna](https://lynna.app/)** — پروژهٔ دیجیتال برای یک پلتفرم مبتنی بر اپلیکیشن، با حضور وب برای معرفی محصول و برند.
-- **[جامع نو](https://jamehno.com/)** — پروژهٔ وب‌سایت برای یک پلتفرم دیجیتال، با تمرکز بر معرفی خدمات و اطلاعات به کاربران.
-
-> این فهرست، نمونه‌ای از پروژه‌هاست و فهرست کامل مشتریان یا پروژه‌ها نیست.  
-> **برای دریافت فهرست کامل پروژه‌ها و جزئیات نقش من در هرکدام، پیام بدهید.**
-
-## فناوری‌ها و زمینه‌های تخصصی
-
-`WordPress` · `Elementor` · `PHP` · `HTML` · `CSS` · `JavaScript`  
-`سئوی فنی` · `سئوی داخلی` · `داده‌های ساختاریافته` · `بررسی سئو`  
-`تحقیق کلمات کلیدی` · `استراتژی محتوا` · `گردش‌کارهای مبتنی بر هوش مصنوعی`
+در کنار تجربه‌ام در PHP و وردپرس، روی توسعهٔ نرم‌افزار با پایتون، اتصال به APIها، پردازش داده و خودکارسازی کارهای تکراری تمرکز دارم. همچنین کاربرد هوش مصنوعی را در ساخت قابلیت‌های مفید برای برنامه‌های وب دنبال می‌کنم.
 
 </details>
 
 <details>
 <summary>Русский</summary>
 
-# Mehdi Derakhshan
+## Mehdi Derakhshan
 
-**Веб-дизайнер и разработчик · Специалист по техническому SEO · Цифровые решения с применением ИИ**
+**Веб-дизайнер и разработчик · Специалист по техническому SEO · PHP и WordPress**
 
-Я работаю в области веб-дизайна и разработки, технического SEO и практического применения искусственного интеллекта. Мои проекты охватывают промышленное оборудование, упаковочные решения, автомобильные услуги, цифровой контент, электронную коммерцию и онлайн-платформы.
+Я разрабатываю и улучшаю сайты: создаю функции для WordPress, устраняю технические проблемы и работаю над производительностью и структурой сайтов. У меня более пяти лет опыта в веб-разработке и цифровых проектах, а также подготовка в области компьютерных наук и информационных технологий.
 
-- 🌐 **Сайт и портфолио:** [iranseo.top](https://iranseo.top)
-- 📍 **Местонахождение:** Иран
-- 🤝 **Открыт к:** международному сотрудничеству и профессиональным проектам
-- ✉️ **Электронная почта:** [mehdidrakhshan32@gmail.com](mailto:mehdidrakhshan32@gmail.com)
-- 🔗 **LinkedIn:** [Профиль](https://ir.linkedin.com/in/mehdi-derakhshan-ab2160202)
-- 📝 **DEV Community:** [dev.to/canseo](https://dev.to/canseo)
-- 💬 **Telegram:** [@mm3_mm3](https://t.me/mm3_mm3)
+Живу в Иране и открыт к международному сотрудничеству и предложениям в сфере разработки.
 
-## Чем я занимаюсь
+[Личный сайт](https://iranseo.top) · [LinkedIn](https://www.linkedin.com/in/mehdi-derakhshan-ab2160202/) · [DEV Community](https://dev.to/canseo) · [Telegram](https://t.me/mm3_mm3)  
+Почта: `mehdidrakhshan32@gmail.com`
 
-- Веб-дизайн и разработка сайтов
-- WordPress, Elementor, PHP, HTML, CSS и JavaScript
-- Техническое и внутреннее SEO
-- Структура сайта, внутренняя перелинковка и структурированные данные
-- SEO-аудиты, исследование ключевых слов и контент-стратегия
-- Применение ИИ в исследованиях, создании контента и рабочих процессах
+### Чем я занимаюсь
 
-## Избранные проекты
+- Разработка корпоративных сайтов и интернет-магазинов на WordPress с использованием Elementor, PHP, HTML, CSS и JavaScript.
+- Разработка и доработка тем и плагинов, внедрение новых функций и устранение технических проблем.
+- Техническое и внутреннее SEO: аудит сайтов, улучшение структуры, внутренних ссылок, структурированных данных и производительности.
+- Исследование ключевых слов, планирование контента и применение инструментов ИИ в рабочих процессах.
 
-Ниже представлены некоторые сайты, связанные с моими проектами. Моя роль и объём работ могли отличаться в зависимости от проекта.
+### Избранные бренды
 
-### Промышленное оборудование и производство
+- **Промышленное оборудование и производство:** ZMMCO, Arian Zagros Machinery, Packation Machinery, Dryer Machinery
+- **Автомобильные услуги:** ZoodKomak
+- **Контент, торговля и цифровые платформы:** Chimohtava, Afrooz Color, Hardware Center, Lynna, Jamehno
 
-- **[ZMMCO](https://zmmco.com/)** — веб-проект для компании в сфере промышленного оборудования, посвящённый представлению техники и производственных решений для бизнеса.
-- **[Arian Zagros Machinery](https://arianzagrosmachinery.com/)** — цифровое представительство компании в сфере оборудования и промышленной техники.
-- **[Packation Machinery](https://packationmachinery.com/)** — веб-проект в сфере упаковочного оборудования и решений для упаковки.
-- **[Dryer Machinery](https://dryer-machinery.com/)** — сайт, посвящённый промышленному сушильному оборудованию и связанной с ним информации.
+Моя роль и объём работы различались в зависимости от проекта. **Чтобы получить резюме, полный список проектов и информацию о моей роли в каждом из них, напишите мне в [Telegram](https://t.me/mm3_mm3) или [LinkedIn](https://www.linkedin.com/in/mehdi-derakhshan-ab2160202/).**
 
-### Автомобильные услуги
-
-- **[ZoodKomak](https://zoodkomak.com/)** — веб-проект в сфере автомобильной помощи и услуг для водителей.
-
-### Контент, торговля и цифровые платформы
-
-- **[Chimohtava](https://chimohtava.ir/)** — цифровой контент-проект с представлением информации или услуг на сайте.
-- **[Afrooz Color](https://afroozcolor.com/)** — сайт для компании, связанной с красками и цветовой продукцией.
-- **[Hardware Center](https://hardwarecenter.ir/)** — веб-проект в сфере компьютерного оборудования и технологий.
-- **[Lynna](https://lynna.app/)** — цифровой проект для платформы на базе приложения.
-- **[Jamehno](https://jamehno.com/)** — веб-проект для цифровой платформы и представления её услуг.
-
-> Это выборка проектов, а не полный список.  
-> **Чтобы получить полный список проектов и узнать о моей роли в каждом из них, напишите мне.**
+Сейчас я изучаю Python, интеграцию с API, обработку данных и автоматизацию, а также применение ИИ в веб-приложениях.
 
 </details>
 
 <details>
 <summary>中文</summary>
 
-# Mehdi Derakhshan
+## Mehdi Derakhshan
 
-**网页设计与开发 · 技术 SEO · AI 数字解决方案**
+**网站设计与开发 · 技术 SEO · PHP 与 WordPress**
 
-我从事网站设计与开发、技术 SEO，以及人工智能工具的实际应用。我的项目涉及工业机械、包装设备、汽车服务、数字内容、电子商务和在线平台等领域。
+我从事网站开发与优化，包括为 WordPress 开发定制功能、排查技术问题，以及改善网站的性能和结构。我有计算机科学与信息技术背景，在网站开发和数字项目方面拥有五年以上的经验。
 
-- 🌐 **网站与作品集：** [iranseo.top](https://iranseo.top)
-- 📍 **所在地：** 伊朗
-- 🤝 **合作意向：** 国际合作与专业项目
-- ✉️ **邮箱：** [mehdidrakhshan32@gmail.com](mailto:mehdidrakhshan32@gmail.com)
-- 🔗 **LinkedIn：** [个人主页](https://ir.linkedin.com/in/mehdi-derakhshan-ab2160202)
-- 📝 **DEV Community：** [dev.to/canseo](https://dev.to/canseo)
-- 💬 **Telegram：** [@mm3_mm3](https://t.me/mm3_mm3)
+现居伊朗，欢迎国际合作及软件开发相关的工作机会。
 
-## 我的工作领域
+[个人网站](https://iranseo.top) · [LinkedIn](https://www.linkedin.com/in/mehdi-derakhshan-ab2160202/) · [DEV Community](https://dev.to/canseo) · [Telegram](https://t.me/mm3_mm3)  
+邮箱：`mehdidrakhshan32@gmail.com`
 
-- 网站设计与开发
-- WordPress、Elementor、PHP、HTML、CSS 和 JavaScript
-- 技术 SEO 与页面 SEO
-- 网站结构、内部链接和结构化数据
-- SEO 审核、关键词研究与内容策略
-- 将 AI 用于研究、内容工作和网站相关流程
+### 工作方向
 
-## 部分项目
+- 使用 WordPress、Elementor、PHP、HTML、CSS 和 JavaScript 开发企业网站和电商网站。
+- 开发和定制 WordPress 主题与插件、集成功能并排查网站故障。
+- 开展技术 SEO 和站内 SEO 审核，优化网站结构、内部链接、结构化数据及网站性能。
+- 开展关键词研究、制定内容计划，并使用 AI 工具辅助研究和日常工作。
 
-以下是与我参与的项目相关的网站示例。根据项目不同，我承担的职责和工作范围可能有所差异。
+### 部分合作品牌
 
-### 工业机械与制造
+- **工业设备与制造：** ZMMCO、Arian Zagros Machinery、Packation Machinery、Dryer Machinery
+- **汽车服务：** ZoodKomak
+- **内容、商业与数字平台：** Chimohtava、Afrooz Color、Hardware Center、Lynna、Jamehno
 
-- **[ZMMCO](https://zmmco.com/)** — 工业机械领域的网站项目，重点展示设备及面向企业客户的生产解决方案。
-- **[Arian Zagros Machinery](https://arianzagrosmachinery.com/)** — 工业机械与设备企业的线上展示项目。
-- **[Packation Machinery](https://packationmachinery.com/)** — 包装机械领域的网站项目，介绍包装设备与相关解决方案。
-- **[Dryer Machinery](https://dryer-machinery.com/)** — 以工业干燥设备及相关信息为重点的网站项目。
+我在不同项目中的职责和工作范围有所不同。**如需我的简历、完整项目列表及我在各项目中的具体职责，请通过 [Telegram](https://t.me/mm3_mm3) 或 [LinkedIn](https://www.linkedin.com/in/mehdi-derakhshan-ab2160202/) 给我留言。**
 
-### 汽车服务
+目前，我正在学习 Python 脚本编写、API 集成、数据处理和自动化，并探索如何在 Web 应用中使用 AI。
 
-- **[ZoodKomak](https://zoodkomak.com/)** — 汽车援助与驾驶者服务领域的网站项目。
-
-### 内容、商业与数字平台
-
-- **[Chimohtava](https://chimohtava.ir/)** — 通过网站展示信息或服务的数字内容项目。
-- **[Afrooz Color](https://afroozcolor.com/)** — 与色彩及相关产品或服务有关的企业网站项目。
-- **[Hardware Center](https://hardwarecenter.ir/)** — 硬件与科技领域的网站项目。
-- **[Lynna](https://lynna.app/)** — 面向应用程序平台的数字产品项目。
-- **[Jamehno](https://jamehno.com/)** — 展示数字平台服务与信息的网站项目。
-
-> 以上仅为部分项目，并非完整项目清单。  
-> **如需完整项目列表及我在各项目中的具体职责，请联系我。**
-
-</details>
-<details>
-<summary>English more avout me</summary>
-
-  # From Web Development to Software Development: A Little About Me
-
-Hello, DEV Community! 👋
-
-I’m **Mehdi Derakhshan**, a web developer with a background in Computer Science and Information Technology. My experience centres on PHP, WordPress, website development and technical SEO. I’m now building on that foundation as I explore Python, automation and AI.
-
-![Mehdi Derakhshan](https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/0z2qtkmqdulj11bgpf07.jpg)
-
-I’ve spent more than five years working across web development and digital projects. Over time, my work has grown beyond building pages to include custom functionality, troubleshooting, performance improvements and managing websites throughout their lifecycle.
-
-This is my introduction to the DEV Community: a little about my background, the technologies I work with and where I’d like to take my development journey next.
-
-## Building Beyond the Interface
-
-I enjoy the problem-solving side of development: understanding a requirement, working out how the pieces fit together and building a practical solution.
-
-My experience includes:
-
-- Planning and developing websites from the ground up
-- Customising and extending PHP-based websites
-- Developing WordPress themes and plugins
-- Building business and e-commerce websites
-- Troubleshooting and improving existing systems
-- Working on technical SEO and website performance
-- Managing websites from launch through ongoing improvements
-
-Working across development and SEO has shaped how I approach web projects. Code, performance, accessibility, content structure and user needs are connected—and decisions in one area can affect the others.
-
-## PHP and WordPress
-
-PHP has been central to much of my practical web development work. I’m particularly interested in using it to extend WordPress beyond its standard features.
-
-My work in this area includes:
-
-- Customising WordPress functionality with PHP
-- Developing and extending plugins
-- Modifying themes and templates
-- Implementing features for specific business requirements
-- Integrating website components
-- Diagnosing technical issues
-- Improving website functionality and performance
-
-I enjoy looking beyond the visible interface to understand how a system works and how it can be made more useful and maintainable.
-
-## Exploring Python, Automation and AI
-
-I’m expanding my focus towards Python, automation and AI. I’m interested in how these technologies can help developers solve practical problems and improve everyday workflows.
-
-Areas I’m exploring include:
-
-- Python scripting and automation
-- API integrations
-- Data processing and analysis
-- AI-powered features for web applications
-- Automating repetitive development and content workflows
-
-I’m continuing to develop my experience in these areas and look forward to sharing what I learn as I build and experiment.
-
-## Where I’m Headed
-
-My goal is to continue growing from web development into broader software development, strengthening my skills in application development, PHP, Python and AI-enabled solutions.
-
-I’m also preparing for a future career move to Australia, with **Developer Programmer (ANZSCO 261312)** as my intended professional direction. I see this as an opportunity to build on my experience, deepen my technical skills and contribute to software development projects in an international environment.
-
-## What I’ll Share on DEV
-
-I plan to use DEV to share practical lessons, experiments and ideas from my work and learning. Topics I’m interested in writing about include:
-
-- PHP and practical web development
-- WordPress plugin development
-- Python scripting and automation
-- AI in web applications
-- Website performance and architecture
-- Technical SEO from a developer’s perspective
-- Challenges and lessons from real-world projects
-
-Rather than simply listing technologies, I’d like to share what I’ve tried, what I’ve learned and what I might do differently next time.
-
-## Let’s Connect
-
-If you’d like to see my résumé or portfolio, please visit [iranseo.top](https://iranseo.top) or message me on Telegram: [@mm3_mm3](https://t.me/mm3_mm3).
-
-- **Website:** [iranseo.top](https://iranseo.top)
-- **LinkedIn:** [Mehdi Derakhshan](https://www.linkedin.com/in/mehdi-derakhshan-ab2160202/)
-- **GitHub:** [github.com/drkhshan/mehdi_derakhshan](https://github.com/drkhshan/mehdi_derakhshan)
-- **Telegram:** [@mm3_mm3](https://t.me/mm3_mm3)
-
-Thanks for reading. I’m looking forward to learning from the DEV community and sharing more along the way.
-
-**Mehdi Derakhshan**  
-*Web Developer | PHP & WordPress | Exploring Python, Automation and AI*
 </details>
