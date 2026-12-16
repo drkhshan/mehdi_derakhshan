@@ -35,8 +35,7 @@ I’m building on my PHP and WordPress experience to move into broader software 
 
 I enjoy taking a business requirement and turning it into a feature that’s useful and maintainable. My work has grown from designing and building websites to extending them with custom functionality, fixing issues after launch, and improving how they perform over time. Working across development and SEO has taught me to consider code, accessibility, performance, content structure, and user needs together.
 
-I’m preparing for a future career move to Australia, with Developer Programmer (ANZSCO 261312) as my intended professional direction. On [DEV Community](https://dev.to/canseo), I plan to share practical lessons from PHP and WordPress development, experiments with Python and automation, and what I’ve learned about website performance and technical SEO.
-![Mehdi Derakhshan](https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/0z2qtkmqdulj11bgpf07.jpg)
+I’m available to take on projects and provide professional services in PHP and WordPress development, Python and automation, website performance optimization, and technical SEO. [DEV Community mehdi derakhshan](https://dev.to/canseo).
 
 </details>
 
